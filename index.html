@@ -191,8 +191,8 @@
 <p class="section-kicker">Contato</p>
 <h2>Quer avaliar se encaixa no seu evento?</h2>
 <p>Envie data, cidade, público e objetivo. A resposta deve ajudar você a defender a escolha internamente — não só receber um orçamento.</p>
-<div class="form-embed fallback-contact" data-form-provider="interim-mailto" data-form-site="palestradeia.com.br" data-subject-prefix="[Lead palestradeia.com.br]">
-<p><strong>Formulário dedicado em implantação.</strong> Este formulário provisório já usa os campos finais e abre um e-mail estruturado para envio.</p>
+<div class="form-embed fallback-contact" data-form-provider="cloudflare-worker" data-form-site="palestradeia.com.br" data-subject-prefix="[Lead palestradeia.com.br]">
+<p><strong>Formulário seguro ativo.</strong> Os dados são enviados por endpoint server-side; se a entrega falhar, a página gera um e-mail estruturado como fallback.</p>
 <form class="lead-form" data-lead-form="">
 <input name="site_origem" type="hidden" value="palestradeia.com.br"/>
 <input name="pagina_origem" type="hidden" value="https://palestradeia.com.br/"/>
@@ -201,6 +201,7 @@
 <input name="utm_campaign" type="hidden" value=""/>
 <input name="utm_term" type="hidden" value=""/>
 <input name="utm_content" type="hidden" value=""/>
+<label class="form-hp" aria-hidden="true">Empresa/site<input autocomplete="off" name="company_url" tabindex="-1"/></label>
 <div class="form-grid">
 <label>Nome<input autocomplete="name" name="name" required=""/></label>
 <label>E-mail<input autocomplete="email" name="email" required="" type="email"/></label>
@@ -211,7 +212,7 @@
 </div>
 <button class="button primary" type="submit">Gerar e-mail de proposta</button>
 </form>
-<p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. O provedor final — Tally/Fillout/Formspree — substituirá este fallback quando custom recipients, subject e Reply-To estiverem validados.</p>
+<p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. Reply-To usa o e-mail informado pelo lead; fallback manual fica disponível se o envio automático falhar.</p>
 </div>
 </section>
 <section class="faq" id="faq"><span>FAQ</span><h2>Perguntas rápidas</h2><details><summary>É palestra técnica?</summary><p>Não. É estratégica e executiva. Ferramentas aparecem como exemplo, não como show de demo.</p></details><details><summary>Serve para público não técnico?</summary><p>Sim. A linguagem é para liderança, RH, inovação, clientes, vendas e conselhos.</p></details><details><summary>O conteúdo é adaptado?</summary><p>Sim. O briefing define público, contexto, setor e mensagem central.</p></details></section>
