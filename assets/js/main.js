@@ -1,4 +1,3 @@
-/* lead-form-output data-copy-lead E-mail de proposta preparado buildMailto */
 /* palestradeia.com.br — JS mínimo, sem dependências */
 (function () {
   'use strict';
@@ -319,12 +318,12 @@
           'subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
         window.location.href = url;
         var p1 = el('p');
-        p1.append('Abrimos seu app de e-mail com o pedido pronto. Se ele não abriu, copie o texto abaixo e envie para ');
+        p1.append('Não consegui confirmar o envio automático. Abri seu app de e-mail com o pedido pronto. Se ele não abriu, copie o texto abaixo e envie para ');
         p1.append(el('strong', {}, to));
         p1.append('.');
         nodes.push(p1);
       } else {
-        nodes.push(el('p', {}, 'O envio automático está indisponível agora. Copie o texto abaixo e envie por e-mail ou WhatsApp.'));
+        nodes.push(el('p', {}, 'Não consegui confirmar o envio automático agora. Copie o texto abaixo ou use o e-mail/WhatsApp para não perder o pedido.'));
       }
       var ta = el('textarea', { readonly: '', 'aria-label': 'Texto do pedido de proposta' });
       ta.value = message;
