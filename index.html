@@ -192,11 +192,27 @@
       <p class="section-kicker">Contato</p>
       <h2>Conte rapidamente o contexto do seu evento</h2>
       <p>Quanto mais claro o objetivo, melhor a proposta: público, cidade, data, formato e o que precisa acontecer depois da palestra.</p>
-      <div class="form-embed fallback-contact" data-form-provider="pending-tally" data-form-site="palestradeia.com.br">
-        <p><strong>Formulário dedicado em implantação.</strong> Campos finais: nome, e-mail, WhatsApp, cidade/UF, data prevista e mensagem/contexto.</p>
-        <p>Enquanto o formulário final não entra, use o contato direto abaixo com o máximo de contexto possível. Sem ritual de cartório.</p>
-        <a class="button primary" href="mailto:contrate@porexemplo.pe?subject=%5BLead%20palestradeia.com.br%5D%20Pedido%20de%20proposta%20%E2%80%94%20palestra%20de%20IA&amp;body=Nome%3A%0AE-mail%3A%0AWhatsApp%3A%0ACidade%2FUF%3A%0AData%20prevista%3A%0AMensagem%2Fcontexto%3A%0A%0AOrigem%3A%20palestradeia.com.br">Enviar briefing por e-mail</a>
-        <p class="form-note">Destino: contrate@porexemplo.pe. O formulário final também notificará Kenneth em kennethcorrea@gmail.com.</p>
+      <div class="form-embed fallback-contact" data-form-provider="interim-mailto" data-form-site="palestradeia.com.br">
+        <p><strong>Formulário dedicado em implantação.</strong> Este formulário provisório já usa os campos finais e abre um e-mail estruturado para envio.</p>
+        <form class="lead-form" id="lead-form-palestradeia">
+          <input type="hidden" name="site_origem" value="palestradeia.com.br">
+          <input type="hidden" name="pagina_origem" value="https://palestradeia.com.br/">
+          <input type="hidden" name="utm_source" value="">
+          <input type="hidden" name="utm_medium" value="">
+          <input type="hidden" name="utm_campaign" value="">
+          <input type="hidden" name="utm_term" value="">
+          <input type="hidden" name="utm_content" value="">
+          <div class="form-grid">
+            <label>Nome<input name="name" autocomplete="name" required></label>
+            <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+            <label>WhatsApp<input name="whatsapp" autocomplete="tel" inputmode="tel" required></label>
+            <label>Cidade/UF<input name="city_state" autocomplete="address-level2" required></label>
+            <label>Data prevista do evento<input name="event_date_text" placeholder="Ex.: maio/2027, ainda a definir"></label>
+            <label class="full">Mensagem/contexto<textarea name="message_context" rows="5" placeholder="Público, formato, objetivo do evento e qualquer restrição importante." required></textarea></label>
+          </div>
+          <button class="button primary" type="submit">Gerar e-mail de proposta</button>
+        </form>
+        <p class="form-note">Destino: contrate@porexemplo.pe, com cópia para kennethcorrea@gmail.com. O provedor final — Tally/Fillout/Formspree — substituirá este fallback quando custom recipients, subject e Reply-To estiverem validados.</p>
       </div>
     </section>
 
