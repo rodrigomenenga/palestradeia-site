@@ -1,4 +1,21 @@
 (function(){
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    const els=[...document.querySelectorAll('[data-parallax]')];
+    let ticking=false;
+    function update(){
+      const y=window.scrollY||0;
+      els.forEach(el=>{
+        const speed=parseFloat(el.dataset.parallax||'0');
+        el.style.transform='translate3d(0,'+(y*speed)+'px,0)';
+      });
+      ticking=false;
+    }
+    window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(update); ticking=true;}},{passive:true});
+    update();
+  }
+})();
+(function(){
   const params = new URLSearchParams(window.location.search);
   const utm = ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
   const EMAIL_TO = 'contrate@porexemplo.pe';
