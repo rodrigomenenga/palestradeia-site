@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://palestradeia.com.br/sitemap.xml
+
+# Agent/LLM reference: https://palestradeia.com.br/llms.txt
