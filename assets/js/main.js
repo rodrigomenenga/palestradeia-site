@@ -341,7 +341,11 @@
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (form.elements.company_url && form.elements.company_url.value) { success(); return; } // honeypot
+      if (form.elements.company_url && form.elements.company_url.value) {
+        track('generate_lead', { method: 'honeypot_suppressed' });
+        success();
+        return;
+      } // honeypot
       if (!validate()) return;
 
       var fd = new FormData(form);
