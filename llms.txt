@@ -1,6 +1,6 @@
 # Palestra de IA com Kenneth Corrêa
 
-> Palestra (keynote) de inteligência artificial para liderança, convenções, eventos para clientes, RH, inovação e fóruns executivos no Brasil. Linguagem executiva, sem tutorial de ferramenta. Investimento de referência: R$ 30.000.
+> Palestra (keynote) de inteligência artificial para liderança, convenções, eventos para clientes, RH, inovação e fóruns executivos no Brasil. Linguagem executiva para gerar clareza, energia e decisão depois do evento. Investimento de referência: R$ 30.000.
 
 ## Palestrante
 
@@ -13,7 +13,7 @@
 
 ## Recortes da palestra
 
-- IA sem circo: para a liderança separar ferramenta, narrativa e decisão real. Indicado para convenções de liderança, C-level e conselhos.
+- IA para decisão executiva: para a liderança transformar curiosidade em clareza, alinhamento e próximos passos. Indicado para convenções de liderança, C-level e conselhos.
 - Cognitive Organizations: como empresas redesenham processos quando IA vira infraestrutura cognitiva; humanos como validadores, não executores. Indicado para inovação, transformação e operações.
 - Agentes de IA e o novo trabalho: o que muda quando tarefas deixam de ser executadas em fila humana; risco, governança e limites. Indicado para RH, cultura e times de gestão.
 - Estratégia na era da abundância cognitiva: quando pensar, produzir e testar fica barato, o gargalo vira julgamento. Indicado para fóruns executivos e eventos para clientes.
