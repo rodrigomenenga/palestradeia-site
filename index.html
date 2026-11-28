@@ -25,7 +25,7 @@
 
   <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/img/kenneth-palco-hero.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles-sinal-20261128-1.css">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <script>
@@ -143,13 +143,13 @@
   <main id="conteudo">
 
     <!-- HERO -->
-    <section class="hero" id="topo" aria-labelledby="hero-title">
-      <div class="hero__media" data-parallax="0.22">
+    <section class="hero" id="topo" data-motion-section aria-labelledby="hero-title">
+      <div class="hero__media" data-parallax="0.18">
         <!-- Trocar por foto de palco própria em alta (≥2400px) quando houver: assets/img/hero-palco.webp -->
         <img src="assets/img/kenneth-palco-hero.webp" alt="Kenneth Corrêa no palco, falando sobre projetos de IA nas empresas para uma plateia de executivos" width="1280" height="720" fetchpriority="high" decoding="async">
       </div>
 
-      <div class="hero__body wrap">
+      <div class="hero__body wrap" data-reveal>
         <h1 class="hero__title" id="hero-title">
           <span class="hero__line"><span style="--i:0">Palestra de IA</span></span>
           <span class="hero__line"><span style="--i:1">que vira decisão.</span></span>
@@ -180,14 +180,14 @@
     </section>
 
     <!-- VÍDEO -->
-    <section class="section stage" id="palco" aria-labelledby="palco-title">
+    <section class="section stage motion-band" id="palco" data-motion-section aria-labelledby="palco-title">
       <div class="wrap">
-        <div class="stage__head">
+        <div class="stage__head" data-reveal>
           <h2 class="h2" id="palco-title">Veja o palestrante Kenneth Corrêa no palco.</h2>
           <p class="lead">Kenneth combina presença, linguagem executiva e densidade para manter a atenção da plateia e transformar o tema em conversa útil depois do evento.</p>
         </div>
 
-        <div class="stage__videos">
+        <div class="stage__videos" data-reveal>
           <figure class="video video--tall">
             <div class="video__frame" data-yt="pNvNqaqlZ5I" data-title="Kenneth Corrêa: speaker reel">
               <img src="https://i.ytimg.com/vi/pNvNqaqlZ5I/maxresdefault.jpg" alt="Capa do speaker reel de Kenneth Corrêa" loading="lazy" decoding="async" width="1280" height="720">
@@ -198,8 +198,8 @@
             <figcaption>Speaker reel, versão curta</figcaption>
           </figure>
           <figure class="video video--wide">
-            <div class="video__frame" data-yt="kt-tmI7ZxyQ" data-title="Kenneth Corrêa: trecho de palestra sobre IA">
-              <img src="assets/img/kenneth-palco-quest3.webp" alt="Kenneth Corrêa no centro do palco durante palestra" loading="lazy" decoding="async" width="1280" height="720">
+            <div class="video__frame" data-yt="kt-tmI7ZxyQ" data-start="2760" data-title="Kenneth Corrêa: trecho de palestra sobre IA">
+              <img src="https://i.ytimg.com/vi/kt-tmI7ZxyQ/maxresdefault.jpg" alt="Capa original do YouTube para trecho de palestra de Kenneth Corrêa" loading="lazy" decoding="async" width="1280" height="720">
               <button class="video__play" type="button" aria-label="Reproduzir trecho de palco">
                 <span class="video__icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg></span>
               </button>
@@ -217,13 +217,13 @@
     </section>
 
     <!-- DOR -->
-    <section class="section pain" id="dor" aria-labelledby="dor-title">
+    <section class="section pain" id="dor" data-motion-section aria-labelledby="dor-title">
       <div class="wrap">
-        <div class="pain__head">
+        <div class="pain__head" data-reveal>
           <h2 class="h2 pain__title" id="dor-title">Seu público já ouviu falar de IA. Agora quer saber o que muda na segunda-feira.</h2>
           <p class="lead pain__lead">Quem contrata a palestra responde por ela duas vezes: antes, para a diretoria; depois, para a plateia.</p>
         </div>
-        <div class="pain__grid">
+        <div class="pain__grid stagger" data-reveal>
           <article class="pain__item">
             <h3 class="h3">Criar uma conversa que continua</h3>
             <p>A melhor palestra não termina no aplauso: ela vira comentário no corredor, pergunta melhor na reunião e decisão mais clara na segunda-feira.</p>
@@ -241,14 +241,14 @@
     </section>
 
     <!-- RECORTES -->
-    <section class="section talks" id="recortes" aria-labelledby="recortes-title">
+    <section class="section talks" id="recortes" data-motion-section aria-labelledby="recortes-title">
       <div class="wrap">
-        <div class="talks__head">
+        <div class="talks__head" data-reveal>
           <h2 class="h2" id="recortes-title">Escolha o recorte pelo objetivo do evento.</h2>
           <p class="lead">Não existe uma palestra de IA que sirva para qualquer público. Cada recorte parte de uma pergunta e deixa uma conversa diferente depois.</p>
         </div>
 
-        <div class="talks__list">
+        <div class="talks__list stagger" data-reveal>
           <details class="talk" id="recorte-ia-sem-circo" open>
             <summary>
               <h3 class="talk__title">IA para decisão executiva</h3>
@@ -337,13 +337,13 @@
     </section>
 
     <!-- FIT POR EVENTO -->
-    <section class="section fit" id="eventos" aria-labelledby="eventos-title">
+    <section class="section fit" id="eventos" data-motion-section aria-labelledby="eventos-title">
       <div class="wrap">
         <div class="fit__head">
           <h2 class="h2" id="eventos-title">Isso cabe no meu evento?</h2>
           <p class="lead">Se o seu público decide, lidera ou influencia, cabe. O recorte muda conforme o formato.</p>
         </div>
-        <ul class="fit__grid">
+        <ul class="fit__grid stagger" data-reveal>
           <li class="fit__item">
             <h3 class="h3">Convenção de liderança</h3>
             <p>Alinha a liderança sobre o que a IA muda na gestão, sem nivelar por baixo.</p>
@@ -379,19 +379,19 @@
     </section>
 
     <!-- PROVA -->
-    <section class="section proof" id="kenneth" aria-labelledby="kenneth-title">
+    <section class="section proof motion-band" id="kenneth" data-motion-section aria-labelledby="kenneth-title">
       <div class="wrap proof__grid">
-        <figure class="portrait">
+        <figure class="portrait" data-parallax="-0.10">
           <div class="portrait__frame">
             <!-- Headshot institucional. Ideal: baixar para assets/img/kenneth-correa.webp e trocar o src. -->
             <img src="assets/img/kenneth-retrato-2026.webp" alt="Retrato de Kenneth Corrêa" width="900" height="540" loading="lazy" decoding="async" data-parallax-inner="0.06">
           </div>
         </figure>
-        <div class="proof__intro">
+        <div class="proof__intro" data-reveal>
           <h2 class="h2" id="kenneth-title">Quem sobe ao palco</h2>
           <p class="lead">Kenneth Corrêa é estrategista de IA e tecnologias emergentes. Fala de IA de dentro da operação: dirige e fundou empresas que vivem o que ele leva ao palco.</p>
         </div>
-        <dl class="proof__facts">
+        <dl class="proof__facts stagger" data-reveal>
           <div><dt>Livro</dt><dd>Autor de <cite>Organizações Cognitivas</cite> (MIT, 2024)</dd></div>
           <div><dt>Ensino</dt><dd>Professor em programas C-Level da FGV</dd></div>
           <div><dt>Palco</dt><dd>2x TEDx e 150+ apresentações para públicos executivos e corporativos</dd></div>
@@ -402,9 +402,9 @@
     </section>
 
     <!-- INVESTIMENTO -->
-    <section class="section invest" id="investimento" aria-labelledby="investimento-title">
+    <section class="section invest" id="investimento" data-motion-section aria-labelledby="investimento-title">
       <div class="wrap">
-        <div class="memo">
+        <div class="memo" data-reveal>
           <div class="memo__price">
             <h2 class="h2" id="investimento-title">Quanto custa?</h2>
             <p class="memo__value"><span class="memo__ref">Investimento de referência</span> R$ 30.000</p>
@@ -456,9 +456,9 @@
     </section>
 
     <!-- PROPOSTA -->
-    <section class="section ask" id="proposta" aria-labelledby="proposta-title">
+    <section class="section ask" id="proposta" data-motion-section aria-labelledby="proposta-title">
       <div class="wrap ask__grid">
-        <div class="ask__intro">
+        <div class="ask__intro" data-reveal>
           <h2 class="h2" id="proposta-title">Peça uma proposta</h2>
           <p class="lead">Envie data, cidade, público e objetivo. Entrando em contato, você entende disponibilidade, formato e possibilidades de negociação especial para o seu evento.</p>
           <ol class="steps">
@@ -475,7 +475,7 @@
           data-cc-user + data-cc-domain: cópia opcional.
           data-whatsapp: opcional, só dígitos com DDI (ex.: 5567999999999). Mostra atalho de WhatsApp na confirmação.
         -->
-        <form class="form" id="form-proposta" data-lead-form novalidate
+        <form class="form" data-reveal id="form-proposta" data-lead-form novalidate
               data-endpoint="/api/lead"
               data-email-user="contrate"
               data-email-domain="porexemplo.pe"
@@ -587,6 +587,6 @@
     <a class="btn btn--signal btn--sm" href="#proposta" data-cta="dock" tabindex="-1">Pedir proposta</a>
   </div>
 
-  <script src="assets/js/main-sinal-20261128-4.js" defer></script>
+  <script src="assets/js/main-sinal-20261128-5.js" defer></script>
 </body>
 </html>

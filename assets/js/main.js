@@ -376,6 +376,49 @@
     });
   }
 
-  /* 10. Ano no rodapé */
+  /* 10. Motion: reveal + subtle parallax */
+  (function(){
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var coarse = window.matchMedia('(hover: none), (max-width: 760px)').matches;
+    var reveal = $$('[data-reveal]');
+    if (reveal.length) {
+      var ro = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){ if(entry.isIntersecting){ entry.target.classList.add('is-visible'); ro.unobserve(entry.target); } });
+      }, { rootMargin: '0px 0px -12% 0px', threshold: .08 });
+      reveal.forEach(function(el){ ro.observe(el); });
+    }
+    var sections = $$('[data-motion-section]');
+    var parallax = $$('[data-parallax]');
+    if (!reduce && sections.length) {
+      var active = new Set();
+      var ticking = false;
+      var so = new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting) active.add(e.target); else active.delete(e.target); }); }, { rootMargin: '180px 0px', threshold: 0 });
+      sections.forEach(function(s){ so.observe(s); });
+      function update(){
+        ticking = false;
+        active.forEach(function(section){
+          var r = section.getBoundingClientRect();
+          var progress = Math.max(-1, Math.min(1, (window.innerHeight/2 - (r.top + r.height/2)) / window.innerHeight));
+          section.style.setProperty('--section-p', progress.toFixed(3));
+          section.style.setProperty('--mx', '50%');
+          section.style.setProperty('--my', String(20 + progress * 10) + '%');
+        });
+        if(!coarse){
+          parallax.forEach(function(el){
+            var sp = parseFloat(el.getAttribute('data-parallax') || '0');
+            var r = el.getBoundingClientRect();
+            if(r.bottom < -120 || r.top > window.innerHeight + 120) return;
+            var off = Math.max(-42, Math.min(42, (window.innerHeight/2 - (r.top + r.height/2)) * sp));
+            el.style.setProperty('--py', off.toFixed(1) + 'px');
+          });
+        }
+      }
+      window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, { passive:true });
+      window.addEventListener('resize', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, { passive:true });
+      update();
+    }
+  })();
+
+  /* 11. Ano no rodapé */
   $$('[data-year]').forEach(function (n) { n.textContent = String(new Date().getFullYear()); });
 })();
