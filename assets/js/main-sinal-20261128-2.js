@@ -304,7 +304,7 @@
       setRecorte('');
       showStatus([
         el('p', { 'class': 'form__status-title' }, 'Pedido enviado.'),
-        el('p', {}, 'Você recebe o retorno com disponibilidade e escopo. O pedido foi enviado diretamente, sem abrir e-mail no seu dispositivo.')
+        el('p', {}, 'Recebemos seu pedido. O próximo retorno será sobre disponibilidade, formato indicado e escopo para o seu evento.')
       ]);
     }
 
