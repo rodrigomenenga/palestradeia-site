@@ -5,7 +5,7 @@
 ## Palestrante
 
 - Kenneth Corrêa, estrategista de IA e tecnologias emergentes
-- Autor de Cognitive Organizations (MIT, 2024)
+- Autor de Organizações Cognitivas (MIT, 2024)
 - Professor em programas C-Level da FGV
 - 2x TEDx speaker; 150+ apresentações internacionais (Brasil, Reino Unido, Estados Unidos e Índia)
 - Diretor, fundador ou CTO de 80 20 Marketing, MedGuias, DataNeural e Por Exemplo
@@ -14,7 +14,7 @@
 ## Recortes da palestra
 
 - IA para decisão executiva: para a liderança transformar curiosidade em clareza, alinhamento e próximos passos. Indicado para convenções de liderança, C-level e conselhos.
-- Cognitive Organizations: como empresas redesenham processos quando IA vira infraestrutura cognitiva; humanos como validadores, não executores. Indicado para inovação, transformação e operações.
+- Organizações Cognitivas: como empresas redesenham processos quando IA vira infraestrutura cognitiva; humanos como validadores, não executores. Indicado para inovação, transformação e operações.
 - Agentes de IA e o novo trabalho: o que muda quando tarefas deixam de ser executadas em fila humana; risco, governança e limites. Indicado para RH, cultura e times de gestão.
 - Estratégia na era da abundância cognitiva: quando pensar, produzir e testar fica barato, o gargalo vira julgamento. Indicado para fóruns executivos e eventos para clientes.
 
@@ -39,3 +39,6 @@
 - A palestra é técnica? Não. Trata IA como decisão de gestão: trabalho, processos e estratégia.
 - Serve para público não técnico? Sim. Linguagem para liderança, RH, comercial e operação.
 - O conteúdo é adaptado? Sim. Recorte, exemplos e ênfase partem do objetivo do evento e do perfil do público.
+
+
+Official Kenneth site: https://kennethcorrea.com.br/
