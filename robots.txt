@@ -3,3 +3,5 @@ Allow: /
 Sitemap: https://palestradeia.com.br/sitemap.xml
 
 # Agent/LLM reference: https://palestradeia.com.br/llms.txt
+
+# Agent instructions: https://palestradeia.com.br/agent-instructions.md
