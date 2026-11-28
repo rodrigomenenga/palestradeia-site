@@ -277,9 +277,7 @@
         'WhatsApp: ' + d.whatsapp,
         'Cidade/UF: ' + d.city_state,
         'Data prevista: ' + d.event_date_text,
-        'Recorte de interesse: ' + (d.recorte || 'Ainda não sei'),
-        '',
-        'Contexto:',
+                'Contexto:',
         (d.message_context || '(não informado)'),
         '',
         'Enviado por palestradeia.com.br'
@@ -306,7 +304,7 @@
       setRecorte('');
       showStatus([
         el('p', { 'class': 'form__status-title' }, 'Pedido enviado.'),
-        el('p', {}, 'Você recebe o retorno com disponibilidade, recorte indicado e escopo. Enquanto isso, o resumo para a diretoria está logo acima.')
+        el('p', {}, 'Você recebe o retorno com disponibilidade e escopo. O pedido foi enviado diretamente, sem abrir e-mail no seu dispositivo.')
       ]);
     }
 
@@ -314,16 +312,13 @@
       var subject = 'Pedido de proposta: palestra de IA | ' + d.city_state + ' | ' + d.event_date_text;
       var nodes = [];
       if (emailReady) {
-        var url = 'mailto:' + to + '?' + (cc ? 'cc=' + encodeURIComponent(cc) + '&' : '') +
-          'subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
-        window.location.href = url;
         var p1 = el('p');
-        p1.append('Não consegui confirmar o envio automático. Abri seu app de e-mail com o pedido pronto. Se ele não abriu, copie o texto abaixo e envie para ');
+        p1.append('Não consegui confirmar o envio automático agora. Não vou abrir e-mail no seu dispositivo. Tente novamente em alguns minutos; se for urgente, copie o texto abaixo e envie para ');
         p1.append(el('strong', {}, to));
         p1.append('.');
         nodes.push(p1);
       } else {
-        nodes.push(el('p', {}, 'Não consegui confirmar o envio automático agora. Copie o texto abaixo ou use o e-mail/WhatsApp para não perder o pedido.'));
+        nodes.push(el('p', {}, 'Não consegui confirmar o envio automático agora. Tente novamente em alguns minutos ou copie o texto abaixo.'));
       }
       var ta = el('textarea', { readonly: '', 'aria-label': 'Texto do pedido de proposta' });
       ta.value = message;
@@ -350,7 +345,7 @@
       if (!validate()) return;
 
       var fd = new FormData(form);
-      fd.delete('site');
+      fd.delete('company_url');
       var d = {};
       fd.forEach(function (v, k) { d[k] = String(v).trim(); });
       var message = buildMessage(d);
@@ -362,16 +357,16 @@
         fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
           .then(function (res) {
             if (!res.ok) throw new Error('HTTP ' + res.status);
-            track('generate_lead', { method: 'endpoint', recorte: d.recorte || 'indefinido' });
+            track('generate_lead', { method: 'endpoint' });
             success();
           })
           .catch(function () {
-            track('generate_lead', { method: 'mailto_fallback', recorte: d.recorte || 'indefinido' });
+            track('lead_delivery_fallback', { method: 'endpoint_failed' });
             fallback(d, message);
           })
           .then(function () { btn.disabled = false; btn.textContent = 'Enviar pedido de proposta'; });
       } else {
-        track('generate_lead', { method: 'mailto', recorte: d.recorte || 'indefinido' });
+        track('lead_delivery_fallback', { method: 'no_endpoint' });
         fallback(d, message);
       }
     });
