@@ -97,7 +97,8 @@
     if (!btn) return;
     btn.addEventListener('click', function () {
       var iframe = document.createElement('iframe');
-      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      var start = frame.getAttribute('data-start') || '';
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' + (start ? '&start=' + encodeURIComponent(start) : '');
       iframe.title = frameEl.getAttribute('data-title') || 'Vídeo';
       iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       iframe.setAttribute('allowfullscreen', '');
